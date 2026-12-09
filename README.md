@@ -2,14 +2,27 @@
 
 로컬 우선 Markdown 메모 앱 inLoco의 정식 배포 저장소입니다.
 
-## 최신 버전 · 6.5.1
+## 최신 버전 · 6.6.0
 
-- [Windows Setup](https://github.com/tystarme/inLoco_release/releases/download/v6.5.1/inLoco-Setup-6.5.1.exe)
-- [Android APK](https://github.com/tystarme/inLoco_release/releases/download/v6.5.1/inLoco-6.5.1-release.apk)
+- [Windows Setup](https://github.com/tystarme/inLoco_release/releases/download/v6.6.0/inLoco-Setup-6.6.0.exe)
+- [Android APK](https://github.com/tystarme/inLoco_release/releases/download/v6.6.0/inLoco-6.6.0-release.apk)
 
 ## 릴리스 기록
 
 <!-- INLOCO_RELEASES_START -->
+<!-- INLOCO_RELEASE:6.6.0:START -->
+### inLoco 6.6.0
+
+- [Windows Setup](https://github.com/tystarme/inLoco_release/releases/download/v6.6.0/inLoco-Setup-6.6.0.exe)
+- [Android APK](https://github.com/tystarme/inLoco_release/releases/download/v6.6.0/inLoco-6.6.0-release.apk)
+
+- 정렬: 폴더 · 노트 이름 차례를 Windows 탐색기와 같게 바꿨습니다 — 기호 · 숫자 → 영어 → 한글 순이고, 숫자는 크기 순(2 다음 10)입니다. 전에는 한글이 영어보다 앞에 왔습니다. 여러 노트 옮기기의 폴더 목록도 같은 차례입니다.
+- 링크: 링크 위에 커서를 잠깐 올리면 주소를 말풍선으로 보여 줍니다(노트 링크는 노트 이름). 읽기 화면 · 편집 화면 · 필기 노트 어디서나 됩니다.
+- PDF 내보내기: '맨 위에 파일 이름 머리글 넣기'를 끌 수 있습니다. 끄면 본문부터 시작합니다.
+- PDF 내보내기: 그림 해상도를 10~100%로 고를 수 있습니다. 낮출수록 PDF가 가벼워지고, 그림이 종이에 놓이는 크기와 글자 선명도는 그대로입니다(예: 큰 사진 한 장 노트 2.1MB → 20%에서 55KB).
+- PDF 내보내기의 두 선택은 다음 내보내기 때 그대로 기억합니다.
+<!-- INLOCO_RELEASE:6.6.0:END -->
+
 <!-- INLOCO_RELEASE:6.5.1:START -->
 ### inLoco 6.5.1
 
